@@ -1,0 +1,1 @@
+a new page link to home page
